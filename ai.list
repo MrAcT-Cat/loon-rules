@@ -1,5 +1,5 @@
 # ai — generated 2026-12-22 from audited subscriptions
-# count: 636
+# count: 627
 DOMAIN-SUFFIX,cursor.com
 DOMAIN-SUFFIX,cursor.sh
 DOMAIN,ai-gateway.vercel.sh
@@ -251,7 +251,6 @@ DOMAIN-SUFFIX,envato.com
 DOMAIN-SUFFIX,envatousercontent.com
 DOMAIN-SUFFIX,events.statsigapi.net
 DOMAIN-SUFFIX,factory.ai
-DOMAIN-SUFFIX,featuregates.org
 DOMAIN-SUFFIX,firebaseinstallations.googleapis.com
 DOMAIN-SUFFIX,firefly.adobe.com
 DOMAIN-SUFFIX,firefly.adobe.io
@@ -300,7 +299,6 @@ DOMAIN-SUFFIX,jules.google
 DOMAIN-SUFFIX,jules.google.com
 DOMAIN-SUFFIX,kilo.ai
 DOMAIN-SUFFIX,kilo.codes
-DOMAIN-SUFFIX,kimi.ai
 DOMAIN-SUFFIX,kiro.dev
 DOMAIN-SUFFIX,kling.ai
 DOMAIN-SUFFIX,labs.google
@@ -334,13 +332,11 @@ DOMAIN-SUFFIX,meta.ai
 DOMAIN-SUFFIX,metaaiusercontent.com
 DOMAIN-SUFFIX,metaaivm.com
 DOMAIN-SUFFIX,midjourney.com
-DOMAIN-SUFFIX,minimax.io
 DOMAIN-SUFFIX,mistral.ai
 DOMAIN-SUFFIX,modelcontextprotocol.com
 DOMAIN-SUFFIX,modelcontextprotocol.io
 DOMAIN-SUFFIX,modelcontextprotocol.net
 DOMAIN-SUFFIX,modelcontextprotocol.org
-DOMAIN-SUFFIX,moonshot.ai
 DOMAIN-SUFFIX,mozilla.ai
 DOMAIN-SUFFIX,muse.ai
 DOMAIN-SUFFIX,muthos.com
@@ -386,10 +382,7 @@ DOMAIN-SUFFIX,pplx.ai
 DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
 DOMAIN-SUFFIX,q.eu-central-1.amazonaws.com
 DOMAIN-SUFFIX,q.us-east-1.amazonaws.com
-DOMAIN-SUFFIX,qoder.com
-DOMAIN-SUFFIX,qwen.ai
 DOMAIN-SUFFIX,qwen.com
-DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,recraft.ai
 DOMAIN-SUFFIX,repl.co
 DOMAIN-SUFFIX,repl.it
@@ -414,7 +407,6 @@ DOMAIN-SUFFIX,spicywriter.com
 DOMAIN-SUFFIX,sso.amazonaws.com
 DOMAIN-SUFFIX,stability.ai
 DOMAIN-SUFFIX,starling.zijieapi.com
-DOMAIN-SUFFIX,statsigapi.net
 DOMAIN-SUFFIX,stitch.withgoogle.com
 DOMAIN-SUFFIX,stripe.com
 DOMAIN-SUFFIX,suno.ai
@@ -632,7 +624,6 @@ DOMAIN,api.wallabytoken.com
 DOMAIN,token-plan-sgp.xiaomimimo.com
 DOMAIN,token-plan-ams.xiaomimimo.com
 DOMAIN,xpersona.co
-DOMAIN-SUFFIX,z.ai
 DOMAIN,api.zeldoc.ai
 DOMAIN,ai.zenifra.com
 DOMAIN,zenmux.ai
