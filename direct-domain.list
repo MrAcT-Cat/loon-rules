@@ -1,5 +1,5 @@
 # direct-domain — generated 2026-12-22 from audited subscriptions
-# count: 3730
+# count: 3735
 DOMAIN,ip.istatmenus.app
 DOMAIN,client.amplifi.com
 DOMAIN,cdn.angruo.com
@@ -458,6 +458,7 @@ DOMAIN-SUFFIX,baiducontent.com
 DOMAIN-SUFFIX,baidufree.com
 DOMAIN-SUFFIX,baidupan.com
 DOMAIN-SUFFIX,baidupcs.com
+DOMAIN-SUFFIX,baidustatic.com
 DOMAIN-SUFFIX,baifae.com
 DOMAIN-SUFFIX,baifendian.com
 DOMAIN-SUFFIX,baifubao.com
@@ -990,6 +991,7 @@ DOMAIN-SUFFIX,dnsv3.com
 DOMAIN-SUFFIX,dnsv4.com
 DOMAIN-SUFFIX,dnsv5.com
 DOMAIN-SUFFIX,doc88.com
+DOMAIN-SUFFIX,docer.com
 DOMAIN-SUFFIX,docin.com
 DOMAIN-SUFFIX,dockerone.com
 DOMAIN-SUFFIX,dogedoge.com
@@ -1211,6 +1213,7 @@ DOMAIN-SUFFIX,gdrc.com
 DOMAIN-SUFFIX,gdtimg.com
 DOMAIN-SUFFIX,geetest.com
 DOMAIN-SUFFIX,geilicdn.com
+DOMAIN-SUFFIX,getui.com
 DOMAIN-SUFFIX,gezida.com
 DOMAIN-SUFFIX,gfan.com
 DOMAIN-SUFFIX,gfund.com
@@ -1436,6 +1439,7 @@ DOMAIN-SUFFIX,icbkus.com
 DOMAIN-SUFFIX,icedropper.com
 DOMAIN-SUFFIX,icevirtuallibrary.com
 DOMAIN-SUFFIX,ichangtou.com
+DOMAIN-SUFFIX,iciba.com
 DOMAIN-SUFFIX,idcgcloudcs.com
 DOMAIN-SUFFIX,idcquan.com
 DOMAIN-SUFFIX,idongdong.com
@@ -2208,6 +2212,7 @@ DOMAIN-SUFFIX,qiumibao.com
 DOMAIN-SUFFIX,qixin.com
 DOMAIN-SUFFIX,qiyi.com
 DOMAIN-SUFFIX,qiyipic.com
+DOMAIN-SUFFIX,qiyukf.com
 DOMAIN-SUFFIX,qizuang.com
 DOMAIN-SUFFIX,qnsdk.com
 DOMAIN-SUFFIX,qnssl.com
